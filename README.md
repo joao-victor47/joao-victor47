@@ -1,16 +1,16 @@
-## Hi there 👋
+### Olá, eu sou o João Victor 👋
 
-<!--
-**joao-victor47/joao-victor47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e apaixonado por desenvolvimento **Front-End**, criando projetos práticos na web enquanto sigo evoluindo na área.
 
-Here are some ideas to get you started:
+- 💻 **Tecnologias em prática:** HTML5, CSS3, JavaScript
+- 🛠️ **Ferramentas do dia a dia:** VS Code, Git & GitHub
+- 🎯 **Foco atual:** Construir projetos web funcionais, evoluir no Front-End e buscar oportunidades de estágio ou freelance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos em destaque
+- **Gerenciador de tarefas** (`Gerenciador-de-tarefas`) — Aplicação web para organização de tarefas.
+- **Sistema de provas** (`Sistema-de-provas`) — Projeto interativo de avaliações/quizzes.
+- **Landing Page** (`landing page`) — Página inicial criada com apoio de IA para estudos e apresentação visual.
+
+### Contato
+- 📧 E-mail: joaoyt75@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-victor-alves-silva-028243426/
